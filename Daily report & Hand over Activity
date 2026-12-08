@@ -19,7 +19,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <!-- Font Awesome for Industrial Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -41,7 +40,6 @@
       }
     };
   </script>
-
   <style>
     ::-webkit-scrollbar {
       width: 6px;
@@ -116,7 +114,6 @@
               </p>
             </div>
           </div>
-
           <!-- Dark Mode Toggle on Mobile -->
           <button id="theme-toggle-mobile" type="button" aria-label="Toggle Dark Mode" class="md:hidden p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
             <i class="fa-solid fa-moon dark:hidden"></i>
@@ -130,17 +127,14 @@
             <i class="fa-solid fa-moon dark:hidden"></i>
             <i class="fa-solid fa-sun hidden dark:inline text-amber-400"></i>
           </button>
-
           <button id="btn-export-csv" type="button" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-semibold border border-slate-700 transition">
             <i class="fa-solid fa-file-csv text-emerald-400"></i>
             <span>Export CSV</span>
           </button>
-
           <button id="btn-open-new" type="button" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-bold shadow-sm transition">
             <i class="fa-solid fa-plus"></i>
             <span>Lapor Problem Baru</span>
           </button>
-
           <button id="btn-open-activity" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-bold shadow-sm transition">
             <i class="fa-solid fa-list-check"></i>
             <span>+ Activity PM/Repair</span>
