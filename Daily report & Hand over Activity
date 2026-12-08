@@ -1,13 +1,4 @@
-Kode HTML telah diperbarui dengan penambahan fitur pengaturan waktu (mulai & selesai) pada setiap activity, problem mesin, serta pada modal Share Shift.
-Ringkasan Perubahan Utama:
- * Waktu Mulai & Selesai pada Activity Tambahan (PM / Repair / Overhaul / dll):
-   * Form Tambah Activity Tambahan kini memiliki kolom input Jam Mulai dan Jam Selesai (Opsional), yang juga menampilkan total durasi pengerjaan secara otomatis pada kartu activity.
-   * Form Update Detail Activity juga dilengkapi pengaturan Jam Mulai dan Jam Selesai sehingga setiap progres tercatat rentang waktunya (misal: 08:00 - 09:30).
- * Waktu Mulai & Selesai pada Problem Mesin:
-   * Form Lapor Problem Mesin Baru dan Update Progress & Riwayat Log kini mendukung input Jam Mulai dan Jam Selesai (otomatis terisi jam saat ini jika status diubah menjadi Terselesaikan / Close).
- * Pengaturan Waktu pada Modal Share Shift:
-   * Ditambahkan pengaturan Tanggal Laporan, Nama Shift (Shift 1 / 2 / 3), Jam Mulai Shift, dan Jam Selesai Shift pada modal Share Shift. Setiap perubahan input pada pengaturan ini akan langsung memperbarui pratinjau teks laporan dan tautan WhatsApp secara otomatis.
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="id" class="light">
 <head>
   <meta charset="UTF-8" />
